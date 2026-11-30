@@ -1,0 +1,13 @@
+Customer_ID,Name,Age,Email,City,Join_Date
+101,yashini,19.0,yashini@gmail.com,Thoothukudi,2026-01-15
+102,ARUN,22.0,ARUN@GMAIL.COM,chennai,15/02/2026
+103,Priya ,,priya@gmail.com,Madurai,2026/03/10
+104,,25.0,unknown,Trichy,10-04-2026
+105,Karthik,150.0,,Coimbatore,2026-05-20
+106, Divya,21.0,divya@gmail.com,CHENNAI,
+107,Sanjay,24.0,sanjay@gmail.com,Salem,25/06/2026
+108,Meena,23.0,meena@gmail.com,Madurai,2026-07-01
+101,yashini,19.0,yashini@gmail.com,Thoothukudi,2026-01-15
+110,Rahul,-5.0,rahul@gmail,Chennai,invalid
+111,,28.0,invalidemail,Salem,2026-08-12
+112,Anitha,26.0,anitha@gmail.com,Trichy,12/09/2026
